@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ludowolfff — боты и веб-сервисы</title>
+<meta name="description" content="Интерактивное портфолио Ludowolfff. Запись на мастер-класс, калькулятор печати и очистка списка заявок.">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#07090e">
+<link rel="icon" type="image/png" href="avatar.png"><link rel="apple-touch-icon" href="avatar.png">
+<meta property="og:title" content="Ludowolfff — боты и веб-сервисы">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Три интерактивных демо. Запись в студию, расчёт стоимости печати и проверка заявок.">
+<meta property="og:image" content="https://marselich41.github.io/portfolio/avatar.png"><link rel="stylesheet" href="main.css">
+</head><body>
+<div class="page">
+<header><a href="#top" class="brand"><img src="avatar.png" width="46" height="46" alt="">ludowolfff</a><nav><a href="#work">Проекты</a><a href="#contact">Контакты</a></nav>
+<a class="telegram" href="https://t.me/ludowolfff" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2 11Q12 6 21 3Q23 2 22 6L19 20Q18.6 22 16 20L10 15.6Q9 15 11 13L18 6.8Q18 6 16.8 7L7 13.4Q6 14 4 13.3L2 12.6Q0 12 2 11"/></svg>Telegram</a></header>
+<main id="top"><section class="hero">
+<div class="cosmos"><canvas id="globe" aria-hidden="true"></canvas></div>
+<div class="intro"><div class="status"><i></i> Свободен для проектов</div>
+<h1>Боты и<br><span>веб-сервисы</span></h1>
+<p>Собираю небольшие инструменты для бизнеса. Помогаю вести запись клиентов, рассчитывать стоимость заказов и приводить данные в порядок.</p>
+<a class="primary" href="#work">Попробовать демо</a></div>
+</section>
+<section id="work"><div class="line"><h2>Проекты</h2><span>Интерактивные демо</span></div>
+<div class="grid">
+<button class="project" data-demo="book">
+<span class="cover first"><span class="chatbox"><b><em>К</em>Студия «Круг»</b><span>Когда вам удобно?</span><strong>Суббота · 12:00</strong><strong>Воскресенье · 15:00</strong></span></span>
+<span class="copy"><small>Сценарий Telegram-бота</small><b>Запись в студию</b><span>Если участник отменит запись, бот предложит место следующему в очереди.</span><u>Открыть демо</u></span></button>
+<button class="project" data-demo="print">
+<span class="cover second"><span class="paper back"></span><span class="paper front"><b>ТИРАЖ</b><span class="aster"></span><small>A3 &nbsp; / &nbsp; 240 г/м²</small></span><span class="tag">× 50</span></span>
+<span class="copy"><small>Калькулятор для сайта</small><b>Печать постеров</b><span>Клиент выбирает формат и бумагу, видит скидку за тираж и скачивает расчёт.</span><u>Открыть демо</u></span></button>
+<button class="project" data-demo="clean">
+<span class="cover third"><span class="sheet"><span class="sheethead">Заявки <b>CSV</b></span><span>Анна <i>Принято</i></span><span>Лев <i>Принято</i></span><span>Анна <i>Дубль</i></span></span></span>
+<span class="copy"><small>Обработка данных</small><b>Проверка заявок</b><span>Инструмент находит повторы по email, отмечает ошибки и собирает чистый CSV.</span><u>Открыть демо</u></span></button>
+</div>
+<p class="note">Все три проекта учебные. Демо работают в браузере, данные остаются на вашем устройстве.</p>
+</section>
+</main>
+<footer id="contact"><div><h2>Обсудим задачу?</h2><p>Напишите, что хотите упростить и к какому сроку.</p></div><a href="https://t.me/ludowolfff" class="primary" target="_blank" rel="noopener">@ludowolfff</a></footer>
+</div>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="bar"><b id="modalTitle"></b><button id="close" aria-label="Закрыть">×</button></div><div id="body"></div></dialog>
+<script src="orbit.js"></script><script src="demos.js"></script>
+</body></html>
+
